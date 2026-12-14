@@ -1,5 +1,3 @@
-# ELEVATE-LABS-TASK2
-Task 2 of the internship in elevate labs
 # Task 2: Exploratory Data Analysis (EDA)
 Did basic exploratory data analysis on the Palmer Penguins dataset using Pandas, Matplotlib, and Seaborn.
 ## What I Checked
